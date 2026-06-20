@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+    <!-- 背景圆 -->
+    <path
+        android:fillColor="#1a1a1a"
+        android:pathData="M40,0A40,40 0 1,1 40,80A40,40 0 1,1 40,0Z"/>
+    <!-- 锁形状 -->
+    <path
+        android:fillColor="#d4af37"
+        android:pathData="M40,20c-6.6,0-12,5.4-12,12v6H26c-2.2,0-4,1.8-4,4v16c0,2.2,1.8,4,4,4h28c2.2,0,4-1.8,4-4V42c0-2.2-1.8-4-4-4h-2v-6C52,25.4,46.6,20,40,20zM40,26c3.3,0,6,2.7,6,6v6H34v-6C34,28.7,36.7,26,40,26z"/>
+</vector>

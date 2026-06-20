@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#d4af37</color>
+    <color name="purple_700">#b8962e</color>
+    <color name="teal_200">#d4af37</color>
+    <color name="teal_700">#b8962e</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gold">#d4af37</color>
+    <color name="gold_dark">#b8962e</color>
+    <color name="dark_bg">#0f0f0f</color>
+    <color name="card_bg">#1a1a1a</color>
+    <color name="warning_red">#f44336</color>
+    <color name="warning_red_dark">#d32f2f</color>
+    <color name="text_primary">#ffffff</color>
+    <color name="text_secondary">#cccccc</color>
+    <color name="text_hint">#888888</color>
+</resources>
