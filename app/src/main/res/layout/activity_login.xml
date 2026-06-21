@@ -74,12 +74,13 @@
                 app:boxCornerRadiusBottomStart="12dp"
                 app:boxCornerRadiusTopEnd="12dp"
                 app:boxCornerRadiusTopStart="12dp"
-                app:boxStrokeColor="#888888"
+                app:boxStrokeColor="#cccccc"
                 app:boxStrokeWidth="1dp"
-                app:boxStrokeWidthFocused="2dp"
-                app:hintTextColor="#888888"
-                app:startIconDrawable="@android:drawable/ic_menu_myplaces"
-                app:startIconTint="#888888">
+                app:boxStrokeWidthFocused="1dp"
+                android:textColorHint="#888888"
+                app:helperTextTextColor="#888888"
+                app:placeholderTextColor="#888888"
+                app:hintTextColor="#888888">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/editTextUsername"
@@ -87,7 +88,8 @@
                     android:layout_height="wrap_content"
                     android:inputType="text"
                     android:textColor="@color/text_primary"
-                    android:textColorHint="#888888" />
+                    android:textColorHighlight="#F44336"
+                    android:textColorHint="@color/gold" />
             </com.google.android.material.textfield.TextInputLayout>
 
             <com.google.android.material.textfield.TextInputLayout
@@ -101,12 +103,13 @@
                 app:boxCornerRadiusBottomStart="12dp"
                 app:boxCornerRadiusTopEnd="12dp"
                 app:boxCornerRadiusTopStart="12dp"
-                app:boxStrokeColor="#888888"
+                app:boxStrokeColor="#cccccc"
+
                 app:boxStrokeWidth="1dp"
-                app:boxStrokeWidthFocused="2dp"
-                app:hintTextColor="#888888"
-                app:startIconDrawable="@android:drawable/ic_lock_lock"
-                app:startIconTint="#888888"
+                app:boxStrokeWidthFocused="1dp"
+
+                app:hintTextColor="#ffffff"
+                app:placeholderTextColor="#888888"
                 app:endIconMode="password_toggle"
                 app:endIconTint="#888888">
 
@@ -116,7 +119,8 @@
                     android:layout_height="wrap_content"
                     android:inputType="textPassword"
                     android:textColor="@color/text_primary"
-                    android:textColorHint="#888888" />
+                    android:textColorHighlight="#F44336"
+                    android:textColorHint="@color/gold" />
             </com.google.android.material.textfield.TextInputLayout>
 
             <com.google.android.material.button.MaterialButton
